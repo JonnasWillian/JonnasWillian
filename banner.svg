@@ -1,53 +1,55 @@
-<svg width="1200" height="200" viewBox="0 0 1200 200" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="340" viewBox="0 0 1200 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t">
+  <title id="t">Jonnas Willian, Coordenador de Desenvolvimento de Software: gestão de equipes, arquitetura e IA aplicada</title>
   <defs>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a2233" stroke-width="1"/>
-    </pattern>
-    <radialGradient id="fade" cx="70%" cy="50%" r="75%">
-      <stop offset="0%" stop-color="#0a0e17" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#0a0e17" stop-opacity="0.9"/>
-    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#151c2c" stroke-width="1"/></pattern>
+    <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#3fd6c0"/><stop offset="1" stop-color="#f2a93b"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <radialGradient id="fade" cx="955" cy="185" r="520" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3fd6c0" stop-opacity="0.10"/><stop offset="1" stop-color="#0a0e17" stop-opacity="0"/></radialGradient>
+    <clipPath id="type"><rect x="60" y="262" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="0.6s" dur="3.2s" fill="freeze"/></rect></clipPath>
   </defs>
-
-  <rect width="1200" height="200" fill="#0a0e17"/>
-  <rect width="1200" height="200" fill="url(#grid)"/>
-  <rect width="1200" height="200" fill="url(#fade)"/>
-
-  <g stroke="#2a3350" stroke-width="1.4" fill="none">
-    <path d="M 940 100 L 1010 55"/>
-    <path d="M 940 100 L 1030 100"/>
-    <path d="M 940 100 L 1010 145"/>
-    <path d="M 940 100 L 950 40"/>
-    <path d="M 940 100 L 945 165"/>
-  </g>
-
-  <g stroke="#3fd6c0" stroke-width="2" fill="none" stroke-linecap="round">
-    <path d="M 940 100 L 1010 55" stroke-dasharray="10 120" stroke-dashoffset="0">
-      <animate attributeName="stroke-dashoffset" from="0" to="-130" dur="3.2s" repeatCount="indefinite"/>
-    </path>
-    <path d="M 940 100 L 1030 100" stroke="#f2a93b" stroke-dasharray="10 120" stroke-dashoffset="-40">
-      <animate attributeName="stroke-dashoffset" from="-40" to="-170" dur="3.2s" repeatCount="indefinite"/>
-    </path>
-    <path d="M 940 100 L 1010 145" stroke-dasharray="10 120" stroke-dashoffset="-80">
-      <animate attributeName="stroke-dashoffset" from="-80" to="-210" dur="3.2s" repeatCount="indefinite"/>
-    </path>
-  </g>
-
-  <circle cx="940" cy="100" r="9" fill="#f2a93b"/>
-  <circle cx="940" cy="100" r="15" fill="none" stroke="#f2a93b" stroke-opacity="0.4" stroke-width="1.5">
-    <animate attributeName="r" values="15;24;15" dur="2.6s" repeatCount="indefinite"/>
-    <animate attributeName="stroke-opacity" values="0.4;0;0.4" dur="2.6s" repeatCount="indefinite"/>
-  </circle>
-
-  <g fill="#3fd6c0">
-    <circle cx="1010" cy="55" r="5"/>
-    <circle cx="1030" cy="100" r="5"/>
-    <circle cx="1010" cy="145" r="5"/>
-    <circle cx="950" cy="40" r="4"/>
-    <circle cx="945" cy="165" r="4"/>
-  </g>
-
-  <text x="60" y="88" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="3" fill="#3fd6c0">DESENVOLVEDOR FULL STACK · ARQUITETURA DE SOFTWARE</text>
-  <text x="58" y="132" font-family="Verdana, Arial, sans-serif" font-size="42" font-weight="700" fill="#e9ecf3">Jonnas Willian</text>
-  <text x="60" y="162" font-family="Verdana, Arial, sans-serif" font-size="18" font-weight="600" fill="#f2a93b">Coordenador de Desenvolvimento de Software</text>
+  <rect width="1200" height="340" rx="14" fill="#0a0e17"/>
+  <rect width="1200" height="340" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="340" rx="14" fill="url(#fade)"/>
+  <rect x="0" y="0" width="1200" height="44" rx="14" fill="#0f1524"/><rect x="0" y="30" width="1200" height="14" fill="#0f1524"/><line x1="0" y1="44" x2="1200" y2="44" stroke="#1f2940" stroke-width="1.5"/>
+  <circle cx="30" cy="22" r="6" fill="#ff5f57"/><circle cx="52" cy="22" r="6" fill="#febc2e"/><circle cx="74" cy="22" r="6" fill="#28c840"/>
+  <text x="600" y="28" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" fill="#8b95ad">jonnas-willian — perfil profissional</text>
+  <circle cx="1172" cy="22" r="5" fill="#3fd6c0"><animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/></circle>
+  <rect x="0" y="44" width="1200" height="2" fill="#3fd6c0" opacity="0.18"><animate attributeName="y" values="44;338;44" dur="9s" repeatCount="indefinite"/></rect>
+  <circle cx="955" cy="185" r="118" fill="none" stroke="#1f2940" stroke-width="1.5" stroke-dasharray="4 10"><animateTransform attributeName="transform" type="rotate" from="0 955 185" to="360 955 185" dur="40s" repeatCount="indefinite"/></circle>
+  <circle cx="955" cy="185" r="62" fill="none" stroke="#1f2940" stroke-width="1.5" stroke-dasharray="2 8"><animateTransform attributeName="transform" type="rotate" from="360 955 185" to="0 955 185" dur="26s" repeatCount="indefinite"/></circle>
+  <path id="l0" d="M 955 185 L 1060 95" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.5" fill="#3fd6c0" filter="url(#glow)"><animateMotion dur="2.60s" begin="-0.0s" repeatCount="indefinite"><mpath href="#l0"/></animateMotion></circle>
+  <circle cx="1060" cy="95" r="6" fill="#3fd6c0"/><circle cx="1060" cy="95" r="11" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"><animate attributeName="r" values="9;17;9" dur="3s" begin="-0.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="3s" begin="-0.0s" repeatCount="indefinite"/></circle>
+  <path id="l1" d="M 955 185 L 1110 185" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.5" fill="#f2a93b" filter="url(#glow)"><animateMotion dur="2.95s" begin="-0.4s" repeatCount="indefinite"><mpath href="#l1"/></animateMotion></circle>
+  <circle cx="1110" cy="185" r="6" fill="#3fd6c0"/><circle cx="1110" cy="185" r="11" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"><animate attributeName="r" values="9;17;9" dur="3s" begin="-0.3s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="3s" begin="-0.3s" repeatCount="indefinite"/></circle>
+  <path id="l2" d="M 955 185 L 1060 275" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.5" fill="#3fd6c0" filter="url(#glow)"><animateMotion dur="3.30s" begin="-0.8s" repeatCount="indefinite"><mpath href="#l2"/></animateMotion></circle>
+  <circle cx="1060" cy="275" r="6" fill="#3fd6c0"/><circle cx="1060" cy="275" r="11" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"><animate attributeName="r" values="9;17;9" dur="3s" begin="-0.6s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="3s" begin="-0.6s" repeatCount="indefinite"/></circle>
+  <path id="l3" d="M 955 185 L 955 70" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.5" fill="#3fd6c0" filter="url(#glow)"><animateMotion dur="3.65s" begin="-1.2s" repeatCount="indefinite"><mpath href="#l3"/></animateMotion></circle>
+  <circle cx="955" cy="70" r="5" fill="#3fd6c0"/><circle cx="955" cy="70" r="10" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"><animate attributeName="r" values="8;16;8" dur="3s" begin="-0.9s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="3s" begin="-0.9s" repeatCount="indefinite"/></circle>
+  <path id="l4" d="M 955 185 L 955 300" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.5" fill="#f2a93b" filter="url(#glow)"><animateMotion dur="2.60s" begin="-1.6s" repeatCount="indefinite"><mpath href="#l4"/></animateMotion></circle>
+  <circle cx="955" cy="300" r="5" fill="#3fd6c0"/><circle cx="955" cy="300" r="10" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"><animate attributeName="r" values="8;16;8" dur="3s" begin="-1.2s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="3s" begin="-1.2s" repeatCount="indefinite"/></circle>
+  <path id="l5" d="M 955 185 L 850 110" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.5" fill="#3fd6c0" filter="url(#glow)"><animateMotion dur="2.95s" begin="-2.0s" repeatCount="indefinite"><mpath href="#l5"/></animateMotion></circle>
+  <circle cx="850" cy="110" r="5" fill="#3fd6c0"/><circle cx="850" cy="110" r="10" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"><animate attributeName="r" values="8;16;8" dur="3s" begin="-1.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="3s" begin="-1.5s" repeatCount="indefinite"/></circle>
+  <path id="l6" d="M 955 185 L 850 260" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.5" fill="#3fd6c0" filter="url(#glow)"><animateMotion dur="3.30s" begin="-2.4s" repeatCount="indefinite"><mpath href="#l6"/></animateMotion></circle>
+  <circle cx="850" cy="260" r="5" fill="#3fd6c0"/><circle cx="850" cy="260" r="10" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"><animate attributeName="r" values="8;16;8" dur="3s" begin="-1.8s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="3s" begin="-1.8s" repeatCount="indefinite"/></circle>
+  <path id="l7" d="M 955 185 L 1150 110" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.5" fill="#f2a93b" filter="url(#glow)"><animateMotion dur="3.65s" begin="-2.8s" repeatCount="indefinite"><mpath href="#l7"/></animateMotion></circle>
+  <circle cx="1150" cy="110" r="4" fill="#3fd6c0"/><circle cx="1150" cy="110" r="9" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"><animate attributeName="r" values="7;15;7" dur="3s" begin="-2.1s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="3s" begin="-2.1s" repeatCount="indefinite"/></circle>
+  <path id="l8" d="M 955 185 L 1150 265" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.5" fill="#3fd6c0" filter="url(#glow)"><animateMotion dur="2.60s" begin="-3.2s" repeatCount="indefinite"><mpath href="#l8"/></animateMotion></circle>
+  <circle cx="1150" cy="265" r="4" fill="#3fd6c0"/><circle cx="1150" cy="265" r="9" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"><animate attributeName="r" values="7;15;7" dur="3s" begin="-2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="3s" begin="-2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="955" cy="185" r="11" fill="#f2a93b" filter="url(#glow)"/><circle cx="955" cy="185" r="18" fill="none" stroke="#f2a93b" stroke-width="1.5"><animate attributeName="r" values="18;32;18" dur="2.6s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.6;0;0.6" dur="2.6s" repeatCount="indefinite"/></circle>
+  <text x="60" y="112" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" letter-spacing="3" fill="#3fd6c0">GESTÃO DE EQUIPES · ARQUITETURA · IA APLICADA</text>
+  <text x="57" y="178" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="58" font-weight="700" fill="#e9ecf3">Jonnas Willian</text>
+  <rect x="60" y="196" width="120" height="4" rx="2" fill="url(#edge)"><animate attributeName="width" values="120;520;120" dur="6s" repeatCount="indefinite"/></rect>
+  <text x="60" y="238" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="23" font-weight="600" fill="#f2a93b">Coordenador de Desenvolvimento de Software</text>
+  <g clip-path="url(#type)"><text x="60" y="283" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" fill="#8b95ad" textLength="630" lengthAdjust="spacing"><tspan fill="#3fd6c0">&gt;</tspan> do entendimento do problema ao sistema em produção</text></g>
+  <rect x="60" y="266" width="10" height="21" fill="#3fd6c0"><animate attributeName="x" from="60" to="700" begin="0.6s" dur="3.2s" fill="freeze"/><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect>
+  <rect x="1" y="1" width="1198" height="338" rx="13" fill="none" stroke="#1f2940" stroke-width="2"/>
 </svg>
