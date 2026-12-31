@@ -1,5 +1,5 @@
 <svg width="600" height="328" viewBox="0 0 600 328" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t">
-  <title id="t">12 profissionais liderados, 12 projetos em paralelo, 22 municípios atendidos e 9 entregas no prazo</title>
+  <title id="t">12 projetos em paralelo, 9 entregas no prazo, 12 profissionais liderados e 22 municípios atendidos</title>
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#151c2c" stroke-width="1"/></pattern>
     <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#3fd6c0"/><stop offset="1" stop-color="#f2a93b"/></linearGradient>
@@ -8,20 +8,20 @@
   <rect width="600" height="328" rx="14" fill="#0a0e17"/>
   <rect width="600" height="328" rx="14" fill="url(#grid)"/>
   <rect x="16" y="16" width="276" height="140" rx="10" fill="#0f1524" stroke="#1f2940" stroke-width="1.5"/>
-  <rect x="16" y="16" width="276" height="140" rx="10" fill="none" stroke="#3fd6c0" stroke-width="2" stroke-dasharray="90 734" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="824" to="0" dur="5.0s" repeatCount="indefinite"/></rect>
+  <path d="M 36 16 h 56" stroke="#3fd6c0" stroke-width="2" stroke-linecap="round"/>
   <text x="154" y="94" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="56" font-weight="700" fill="#3fd6c0">12</text>
-  <text x="154" y="131" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="17" letter-spacing="1" fill="#8b95ad">PROFISSIONAIS LIDERADOS</text>
+  <text x="154" y="131" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="17" letter-spacing="1" fill="#8b95ad">PROJETOS EM PARALELO</text>
   <rect x="308" y="16" width="276" height="140" rx="10" fill="#0f1524" stroke="#1f2940" stroke-width="1.5"/>
-  <rect x="308" y="16" width="276" height="140" rx="10" fill="none" stroke="#3fd6c0" stroke-width="2" stroke-dasharray="90 734" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="824" to="0" dur="5.6s" repeatCount="indefinite"/></rect>
-  <text x="446" y="94" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="56" font-weight="700" fill="#3fd6c0">12</text>
-  <text x="446" y="131" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="17" letter-spacing="1" fill="#8b95ad">PROJETOS EM PARALELO</text>
+  <path d="M 328 16 h 56" stroke="#3fd6c0" stroke-width="2" stroke-linecap="round"/>
+  <text x="446" y="94" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="56" font-weight="700" fill="#3fd6c0">9</text>
+  <text x="446" y="131" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="17" letter-spacing="1" fill="#8b95ad">ENTREGAS NO PRAZO</text>
   <rect x="16" y="172" width="276" height="140" rx="10" fill="#0f1524" stroke="#1f2940" stroke-width="1.5"/>
-  <rect x="16" y="172" width="276" height="140" rx="10" fill="none" stroke="#f2a93b" stroke-width="2" stroke-dasharray="90 734" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="824" to="0" dur="6.2s" repeatCount="indefinite"/></rect>
-  <text x="154" y="250" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="56" font-weight="700" fill="#f2a93b">22</text>
-  <text x="154" y="287" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="17" letter-spacing="1" fill="#8b95ad">MUNICÍPIOS ATENDIDOS</text>
+  <path d="M 36 172 h 56" stroke="#f2a93b" stroke-width="2" stroke-linecap="round"/>
+  <text x="154" y="250" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="56" font-weight="700" fill="#f2a93b">12</text>
+  <text x="154" y="287" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="17" letter-spacing="1" fill="#8b95ad">PROFISSIONAIS LIDERADOS</text>
   <rect x="308" y="172" width="276" height="140" rx="10" fill="#0f1524" stroke="#1f2940" stroke-width="1.5"/>
-  <rect x="308" y="172" width="276" height="140" rx="10" fill="none" stroke="#f2a93b" stroke-width="2" stroke-dasharray="90 734" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="824" to="0" dur="6.8s" repeatCount="indefinite"/></rect>
-  <text x="446" y="250" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="56" font-weight="700" fill="#f2a93b">9</text>
-  <text x="446" y="287" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="17" letter-spacing="1" fill="#8b95ad">ENTREGAS NO PRAZO</text>
+  <path d="M 328 172 h 56" stroke="#f2a93b" stroke-width="2" stroke-linecap="round"/>
+  <text x="446" y="250" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="56" font-weight="700" fill="#f2a93b">22</text>
+  <text x="446" y="287" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="17" letter-spacing="1" fill="#8b95ad">MUNICÍPIOS ATENDIDOS</text>
   <rect x="1" y="1" width="598" height="326" rx="13" fill="none" stroke="#1f2940" stroke-width="2"/>
 </svg>

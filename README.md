@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banner-celular.svg">
-  <img width="100%" src="banner.svg" alt="Jonnas Willian, Coordenador de Desenvolvimento de Software">
+  <img width="100%" src="banner.svg" alt="Jonnas Willian, Coordenador de Desenvolvimento de Software: gestão de projetos e equipes, arquitetura e IA aplicada">
 </picture>
 
 <br/>
@@ -15,19 +15,19 @@
 <br/>
 
 <div align="center">
-  <strong>Coordeno pessoas, clientes e tecnologia para que sistemas essenciais ao setor público, à saúde e às empresas sejam entregues com qualidade e continuem funcionando.</strong>
+  <strong>Conduzo projetos, equipes e clientes para que sistemas essenciais ao setor público, à saúde e às empresas sejam entregues no prazo, com qualidade, e continuem funcionando.</strong>
 </div>
 
 <br/>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/metricas-celular.svg">
-  <img width="100%" src="assets/metricas.svg" alt="12 profissionais liderados, 12 projetos em paralelo, 22 municípios atendidos e 9 entregas no prazo">
+  <img width="100%" src="assets/metricas.svg" alt="12 projetos em paralelo, 9 entregas no prazo, 12 profissionais liderados e 22 municípios atendidos">
 </picture>
 
 ## `01` Em resumo
 
-Sou Coordenador de Desenvolvimento de Software. Na prática, transformo a necessidade do cliente em sistema funcionando: entendo o problema, defino a solução técnica, organizo as equipes que a constroem e respondo pelo resultado depois da entrega.
+Sou Coordenador de Desenvolvimento de Software, com atuação em gestão de projetos, gestão de equipes e arquitetura. Na prática, transformo a necessidade do cliente em sistema funcionando: negocio o escopo, planejo as etapas, defino a solução técnica, organizo as equipes, acompanho prazos e riscos e respondo pelo resultado depois da entrega.
 
 São mais de 5 anos em tecnologia, do suporte à coordenação, passando por desenvolvimento e liderança técnica. Bacharel em Ciência da Computação e pós-graduado em Big Data, Analytics e BI. Salvador, Bahia.
 
@@ -35,8 +35,9 @@ São mais de 5 anos em tecnologia, do suporte à coordenação, passando por des
 
 | Atribuição | O que faço e onde | O que isso gera |
 |---|---|---|
+| **Gestão de projetos** | Conduzo 12 projetos em paralelo com Scrum (ciclos curtos, com planejamento e revisão) e Kanban (quadro visual que mostra o andamento de cada atividade), do planejamento ao acompanhamento de prazos e riscos | 9 entregas em produção desde maio de 2026, todas no prazo |
 | **Gestão de pessoas** | Lidero 12 profissionais nas equipes de desenvolvimento, com conversa individual de feedback todo mês, plano de desenvolvimento individual (PDI), pareceres formais de promoção, seleção e integração de novos profissionais | 6 promoções apoiadas, 4 desenvolvedores contratados e trabalho distribuído por senioridade e demanda |
-| **Cliente e produto** | Junto ao cliente, levanto necessidades (discovery), negocio escopo, apresento protótipos e provas de conceito e acompanho a validação das entregas (homologação) | Escopo claro e entrega validada por quem vai usar: 9 entregas em produção, todas no prazo |
+| **Cliente e produto** | Junto ao cliente, levanto necessidades (discovery), negocio escopo, apresento protótipos e provas de conceito (testes reduzidos de viabilidade) e acompanho a validação das entregas (homologação) | Escopo claro e entrega validada por quem vai usar |
 | **Arquitetura e nuvem** | Defino a estrutura técnica dos sistemas, os ambientes em nuvem e a publicação automatizada de novas versões (CI/CD) | Base para sistemas estáveis, com custo controlado e prontos para crescer |
 | **Avaliação e sustentação** | Avalio sistemas de terceiros antes de assumi-los (due diligence), conduzo a transição com manuais de operação (runbooks) e mantenho manutenção e evolução contínuas | 5 sistemas legados avaliados e assumidos, com continuidade do serviço e menos dependência de pessoas-chave |
 | **Governança e segurança** | Implemento, nos sistemas e no processo de engenharia, as regras e validações de segurança da informação exigidas pela ISO 27001, e exijo validação em ambiente de testes antes de cada mudança estrutural | Mudanças controladas e dados sensíveis protegidos |
@@ -53,22 +54,28 @@ São mais de 5 anos em tecnologia, do suporte à coordenação, passando por des
 - **Até 60% menos tempo de consulta a dados e 25% menos custo de infraestrutura**: como desenvolvedor, corrigi as relações e junções entre tabelas de um relatório que estourava o tempo limite no cliente, e o erro de timeout deixou de ocorrer.
 - **Arquitetura e especificação técnica** de uma plataforma cujos indicadores apoiam a gestão de contratos públicos.
 
-## `04` Minha rotina
+## `04` Como conduzo projetos
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/fluxo-celular.svg">
-  <img width="100%" src="assets/fluxo.svg" alt="Ciclo em seis etapas: entendimento do problema, arquitetura, execução, homologação, produção e sustentação">
+  <img width="100%" src="assets/fluxo.svg" alt="Condução de um projeto em seis etapas: escopo, planejamento, execução, homologação, entrega e sustentação">
 </picture>
+
+- **Escopo e planejamento**: combino com o cliente o que entra em cada entrega e distribuo o trabalho por senioridade e demanda de cada projeto.
+- **Acompanhamento e riscos**: planejamento semanal com as equipes, ponto de controle semanal com clientes e plano de mitigação, com as medidas para reduzir cada risco técnico.
+- **Entrega e continuidade**: homologação, publicação, repasse organizado a quem vai operar o sistema (handover) e retrospectiva, a reunião que registra o que melhorar.
+
+## `05` Minha rotina
 
 | Quando | O que acontece |
 |---|---|
 | **Toda semana** | Planejamento com as equipes, ponto de controle com clientes e alinhamento por projeto |
 | **Todo mês** | Conversa individual de feedback com cada profissional |
-| **A cada entrega** | Demonstração ao cliente, validação em ambiente de testes e publicação |
+| **A cada entrega** | Demonstração ao cliente, validação em ambiente de testes, publicação, repasse (handover) e retrospectiva |
 | **Em períodos de menor demanda** | Evolução dos sistemas em sustentação: melhorias de usabilidade, automação e estudo de novas ferramentas, testadas em base de testes e validadas com clientes selecionados |
 | **Quando necessário** | Entrevistas de seleção, implantação em campo, apresentações presenciais e avaliação de sistemas a assumir |
 
-## `05` Setores em que atuo
+## `06` Setores em que atuo
 
 | Setor | Tipo de sistema |
 |---|---|
@@ -78,7 +85,7 @@ São mais de 5 anos em tecnologia, do suporte à coordenação, passando por des
 | **Mercado jurídico** | Automação jurídica com cadeias de agentes de IA |
 | **Gestão empresarial** | ERP para engenharia e obras |
 
-## `06` Trajetória
+## `07` Trajetória
 
 <div align="center">
 
@@ -86,18 +93,24 @@ São mais de 5 anos em tecnologia, do suporte à coordenação, passando por des
 
 </div>
 
-## `07` Projetos autorais
+## `08` Projetos autorais
 
 - **Finanças Mensais**: aplicativo de controle financeiro em React Native e Expo, com dados armazenados apenas no aparelho. Em análise pela Play Store.
 - **SaaS de agendamento**: página de agendamento e painel multi-tenant para prestadores de serviços locais, sobre Supabase.
 - **[Tradução offline](https://github.com/JonnasWillian/personalTranslate)**: aplicativo de tradução que funciona sem conexão, em desenvolvimento.
 
-## `08` Tecnologias
+## `09` Tecnologias e métodos
 
 <details>
-<summary><strong>Ver as tecnologias com que trabalho</strong></summary>
+<summary><strong>Ver as tecnologias e os métodos com que trabalho</strong></summary>
 
 <br/>
+
+**Gestão de projetos**
+<div align="center">
+  <img src="https://img.shields.io/badge/Scrum-0f1524?style=for-the-badge" height="32" alt="Scrum" />
+  <img src="https://img.shields.io/badge/Kanban-0f1524?style=for-the-badge" height="32" alt="Kanban" />
+</div>
 
 **Backend**
 <div align="center">
@@ -157,13 +170,6 @@ São mais de 5 anos em tecnologia, do suporte à coordenação, passando por des
 </div>
 
 </details>
-
-## `09` Contribuições
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JonnasWillian/JonnasWillian/output/github-contribution-grid-snake-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/JonnasWillian/JonnasWillian/output/github-contribution-grid-snake.svg" alt="Cobrinha percorrendo o gráfico de contribuições do GitHub">
-</picture>
 
 ## `10` Contato
 
