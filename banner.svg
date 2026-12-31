@@ -5,43 +5,46 @@
     <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#3fd6c0"/><stop offset="1" stop-color="#f2a93b"/></linearGradient>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <radialGradient id="fade" cx="955" cy="145" r="520" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3fd6c0" stop-opacity="0.10"/><stop offset="1" stop-color="#0a0e17" stop-opacity="0"/></radialGradient>
-    <style>
-      .sinal{opacity:0;animation:sinal 10s ease-in-out infinite}
-      @keyframes sinal{0%{transform:translate(0,0);opacity:0}5%{opacity:1}35%{opacity:1}40%,100%{transform:translate(155px,0px);opacity:0}}
-      @media (prefers-reduced-motion:reduce){.sinal{animation:none}}
-    </style>
   </defs>
   <rect width="1200" height="300" rx="14" fill="#0a0e17"/>
   <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
   <rect width="1200" height="300" rx="14" fill="url(#fade)"/>
   <g transform="translate(0 -40)">
-  <circle cx="955" cy="185" r="118" fill="none" stroke="#1f2940" stroke-width="1.5" stroke-dasharray="4 10"></circle>
-  <circle cx="955" cy="185" r="62" fill="none" stroke="#1f2940" stroke-width="1.5" stroke-dasharray="2 8"></circle>
+  <circle cx="955" cy="185" r="118" fill="none" stroke="#1f2940" stroke-width="1.5" stroke-dasharray="4 10"><animateTransform attributeName="transform" type="rotate" from="0 955 185" to="360 955 185" dur="60s" repeatCount="indefinite"/></circle>
+  <circle cx="955" cy="185" r="62" fill="none" stroke="#1f2940" stroke-width="1.5" stroke-dasharray="2 8"><animateTransform attributeName="transform" type="rotate" from="360 955 185" to="0 955 185" dur="40s" repeatCount="indefinite"/></circle>
   <path id="l0" d="M 955 185 L 1060 95" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.2" fill="#3fd6c0" filter="url(#glow)"><animateMotion dur="3.4s" begin="-0.0s" repeatCount="indefinite"><mpath href="#l0"/></animateMotion></circle>
   <circle cx="1060" cy="95" r="6" fill="#3fd6c0"/><circle cx="1060" cy="95" r="11" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"></circle>
   <path id="l1" d="M 955 185 L 1110 185" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.2" fill="#f2a93b" filter="url(#glow)"><animateMotion dur="3.9s" begin="-0.7s" repeatCount="indefinite"><mpath href="#l1"/></animateMotion></circle>
   <circle cx="1110" cy="185" r="6" fill="#3fd6c0"/><circle cx="1110" cy="185" r="11" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"></circle>
   <path id="l2" d="M 955 185 L 1060 275" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.2" fill="#3fd6c0" filter="url(#glow)"><animateMotion dur="4.4s" begin="-1.4s" repeatCount="indefinite"><mpath href="#l2"/></animateMotion></circle>
   <circle cx="1060" cy="275" r="6" fill="#3fd6c0"/><circle cx="1060" cy="275" r="11" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"></circle>
   <path id="l3" d="M 955 185 L 955 70" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.2" fill="#3fd6c0" filter="url(#glow)"><animateMotion dur="4.9s" begin="-2.1s" repeatCount="indefinite"><mpath href="#l3"/></animateMotion></circle>
   <circle cx="955" cy="70" r="5" fill="#3fd6c0"/><circle cx="955" cy="70" r="10" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"></circle>
   <path id="l4" d="M 955 185 L 955 300" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.2" fill="#f2a93b" filter="url(#glow)"><animateMotion dur="3.4s" begin="-2.8s" repeatCount="indefinite"><mpath href="#l4"/></animateMotion></circle>
   <circle cx="955" cy="300" r="5" fill="#3fd6c0"/><circle cx="955" cy="300" r="10" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"></circle>
   <path id="l5" d="M 955 185 L 850 110" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.2" fill="#3fd6c0" filter="url(#glow)"><animateMotion dur="3.9s" begin="-3.5s" repeatCount="indefinite"><mpath href="#l5"/></animateMotion></circle>
   <circle cx="850" cy="110" r="5" fill="#3fd6c0"/><circle cx="850" cy="110" r="10" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"></circle>
   <path id="l6" d="M 955 185 L 850 260" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.2" fill="#3fd6c0" filter="url(#glow)"><animateMotion dur="4.4s" begin="-4.2s" repeatCount="indefinite"><mpath href="#l6"/></animateMotion></circle>
   <circle cx="850" cy="260" r="5" fill="#3fd6c0"/><circle cx="850" cy="260" r="10" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"></circle>
   <path id="l7" d="M 955 185 L 1150 110" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.2" fill="#f2a93b" filter="url(#glow)"><animateMotion dur="4.9s" begin="-4.9s" repeatCount="indefinite"><mpath href="#l7"/></animateMotion></circle>
   <circle cx="1150" cy="110" r="4" fill="#3fd6c0"/><circle cx="1150" cy="110" r="9" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"></circle>
   <path id="l8" d="M 955 185 L 1150 265" stroke="#2a3350" stroke-width="1.4" fill="none"/>
+  <circle r="3.2" fill="#3fd6c0" filter="url(#glow)"><animateMotion dur="3.4s" begin="-5.6s" repeatCount="indefinite"><mpath href="#l8"/></animateMotion></circle>
   <circle cx="1150" cy="265" r="4" fill="#3fd6c0"/><circle cx="1150" cy="265" r="9" fill="none" stroke="#3fd6c0" stroke-opacity="0.35"></circle>
-  <circle class="sinal" cx="955" cy="185" r="3.5" fill="#3fd6c0"/>
-  <circle cx="955" cy="185" r="11" fill="#f2a93b" filter="url(#glow)"/><circle cx="955" cy="185" r="18" fill="none" stroke="#f2a93b" stroke-width="1.5" stroke-opacity="0.45"></circle>
+  <circle cx="955" cy="185" r="11" fill="#f2a93b" filter="url(#glow)"/><circle cx="955" cy="185" r="18" fill="none" stroke="#f2a93b" stroke-width="1.5" stroke-opacity="0.45"><animate attributeName="r" values="18;30;18" dur="3.2s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.55;0;0.55" dur="3.2s" repeatCount="indefinite"/></circle>
   <text x="60" y="112" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" letter-spacing="2" fill="#3fd6c0">GESTÃO DE PROJETOS E EQUIPES · ARQUITETURA · IA APLICADA</text>
   <text x="57" y="178" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="58" font-weight="700" fill="#e9ecf3">Jonnas Willian</text>
   <rect x="60" y="196" width="120" height="4" rx="2" fill="url(#edge)"></rect>
   <text x="60" y="238" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="23" font-weight="600" fill="#f2a93b">Coordenador de Desenvolvimento de Software</text>
-  <g><text x="60" y="283" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" fill="#8b95ad" textLength="606" lengthAdjust="spacing">do entendimento do problema ao sistema em produção</text></g>
+  <g><text x="60" y="283" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" fill="#8b95ad" textLength="667" lengthAdjust="spacing">projetos conduzidos do escopo à sustentação em produção</text></g>
   </g>
   <rect x="1" y="1" width="1198" height="298" rx="13" fill="none" stroke="#1f2940" stroke-width="2"/>
 </svg>
