@@ -35,7 +35,7 @@ São mais de 5 anos em tecnologia, do suporte à coordenação, passando por des
 
 | Atribuição | O que faço e onde | O que isso gera |
 |---|---|---|
-| **Gestão de projetos** | Conduzo 12 projetos em paralelo com Scrum (ciclos curtos, com planejamento e revisão) e Kanban (quadro visual que mostra o andamento de cada atividade), do planejamento ao acompanhamento de prazos e riscos | 9 entregas em produção desde maio de 2026, todas no prazo |
+| **Gestão de projetos** | Conduzo 12 projetos em paralelo com Scrum (ciclos curtos, com planejamento e revisão) e Kanban (quadro visual que mostra o andamento de cada atividade): defino cronogramas e marcos (etapas importantes com data), priorizo a fila de pendências (backlog), planejo a capacidade das equipes e acompanho prazos e riscos, com relatório semanal do planejado e do entregue | 9 entregas em produção desde maio de 2026, todas no prazo, com o andamento de cada projeto visível e os riscos informados à direção |
 | **Gestão de pessoas** | Lidero 12 profissionais nas equipes de desenvolvimento, com conversa individual de feedback todo mês, plano de desenvolvimento individual (PDI), pareceres formais de promoção, seleção e integração de novos profissionais | 6 promoções apoiadas, 4 desenvolvedores contratados e trabalho distribuído por senioridade e demanda |
 | **Cliente e produto** | Junto ao cliente, levanto necessidades (discovery), negocio escopo, apresento protótipos e provas de conceito (testes reduzidos de viabilidade) e acompanho a validação das entregas (homologação) | Escopo claro e entrega validada por quem vai usar |
 | **Arquitetura e nuvem** | Defino a estrutura técnica dos sistemas, os ambientes em nuvem e a publicação automatizada de novas versões (CI/CD) | Base para sistemas estáveis, com custo controlado e prontos para crescer |
@@ -62,14 +62,14 @@ São mais de 5 anos em tecnologia, do suporte à coordenação, passando por des
 </picture>
 
 - **Escopo e planejamento**: combino com o cliente o que entra em cada entrega e distribuo o trabalho por senioridade e demanda de cada projeto.
-- **Acompanhamento e riscos**: planejamento semanal com as equipes, ponto de controle semanal com clientes e plano de mitigação, com as medidas para reduzir cada risco técnico.
+- **Acompanhamento e riscos**: planejamento semanal com as equipes, ponto de controle semanal com clientes, relatório semanal por projeto, que compara o planejado com o entregue, e plano de mitigação, com as medidas para reduzir cada risco técnico.
 - **Entrega e continuidade**: homologação, publicação, repasse organizado a quem vai operar o sistema (handover) e retrospectiva, a reunião que registra o que melhorar.
 
 ## `05` Minha rotina
 
 | Quando | O que acontece |
 |---|---|
-| **Toda semana** | Planejamento com as equipes, ponto de controle com clientes e alinhamento por projeto |
+| **Toda semana** | Planejamento com as equipes, ponto de controle com clientes, alinhamento e relatório de andamento por projeto |
 | **Todo mês** | Conversa individual de feedback com cada profissional |
 | **A cada entrega** | Demonstração ao cliente, validação em ambiente de testes, publicação, repasse (handover) e retrospectiva |
 | **Em períodos de menor demanda** | Evolução dos sistemas em sustentação: melhorias de usabilidade, automação e estudo de novas ferramentas, testadas em base de testes e validadas com clientes selecionados |
@@ -171,7 +171,14 @@ São mais de 5 anos em tecnologia, do suporte à coordenação, passando por des
 
 </details>
 
-## `10` Contato
+## `10` Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JonnasWillian/JonnasWillian/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/JonnasWillian/JonnasWillian/output/github-contribution-grid-snake.svg" alt="Cobrinha percorrendo o gráfico de contribuições do GitHub">
+</picture>
+
+## `11` Contato
 
 <div align="center">
   <a href="https://www.linkedin.com/in/jonnaswillian/"><img src="https://img.shields.io/badge/LinkedIn-0f1524?style=for-the-badge" height="38" alt="LinkedIn" /></a>
